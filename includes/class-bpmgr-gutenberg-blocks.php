@@ -67,6 +67,7 @@ class BPMGR_Gutenberg_Blocks {
 		register_block_type(
 			'bpmgr/block-preset',
 			array(
+				'api_version'     => 3,
 				'editor_script'   => $handle,
 				'render_callback' => array( $this, 'render_block_preset' ),
 				'attributes'      => array(

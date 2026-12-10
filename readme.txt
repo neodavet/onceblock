@@ -2,9 +2,9 @@
 Contributors: davet86, alkesh7
 Tags: gutenberg, blocks, presets, reusable, native
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.7
+Stable tag: 1.0.8
 Text Domain: onceblock
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -89,6 +89,11 @@ Go to Settings > Blocks Presets and modify the "ACF Block Folders" setting to sp
 
 == Changelog ==
 
+= 1.0.8 =
+* Tested with WordPress 7.2
+* Changed: the Block Preset block now registers with Block API version 3 for full iframed-editor compatibility
+* Changed: the block's editor controls adopt the current component sizing defaults
+
 = 1.0.7 =
 * Changed: the Plugin URI now points to the renamed GitHub repository (neodavet/onceblock)
 * Added: automatic deployment from GitHub to WordPress.org
@@ -149,6 +154,9 @@ Go to Settings > Blocks Presets and modify the "ACF Block Folders" setting to sp
 * Comprehensive uninstall cleanup
 
 == Upgrade Notice ==
+
+= 1.0.8 =
+WordPress 7.2 compatibility: the Block Preset block now uses Block API version 3 for the iframed editor. No changes to saved content.
 
 = 1.0.7 =
 Updates the Plugin URI to the renamed GitHub repository. No functional changes.
