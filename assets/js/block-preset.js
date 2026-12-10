@@ -69,6 +69,7 @@
     }
 
     registerBlockType('bpmgr/block-preset', {
+        apiVersion: 3,
         title: __('Block Preset', 'onceblock'),
         icon: 'block-default',
         category: 'widgets',
@@ -111,23 +112,31 @@
                     wp.element.createElement(InspectorControls, null,
                         wp.element.createElement(PanelBody, { title: __('Preset', 'onceblock'), initialOpen: true },
                             wp.element.createElement(TextControl, {
+                                __next40pxDefaultSize: true,
+                                __nextHasNoMarginBottom: true,
                                 label: __('Search', 'onceblock'),
                                 value: search || '',
                                 onChange: (v) => setAttributes({ search: v })
                             }),
                             wp.element.createElement(SelectControl, {
+                                __next40pxDefaultSize: true,
+                                __nextHasNoMarginBottom: true,
                                 label: __('Filter by Category', 'onceblock'),
                                 value: categoryId || 0,
                                 options: [{ label: __('All categories', 'onceblock'), value: 0 }].concat((categories || []).map(t => ({ label: t.name, value: t.id }))),
                                 onChange: (val) => setAttributes({ categoryId: parseInt(val, 10) || 0 })
                             }),
                             wp.element.createElement(SelectControl, {
+                                __next40pxDefaultSize: true,
+                                __nextHasNoMarginBottom: true,
                                 label: __('Filter by Tag', 'onceblock'),
                                 value: tagId || 0,
                                 options: [{ label: __('All tags', 'onceblock'), value: 0 }].concat((tags || []).map(t => ({ label: t.name, value: t.id }))),
                                 onChange: (val) => setAttributes({ tagId: parseInt(val, 10) || 0 })
                             }),
                             wp.element.createElement(SelectControl, {
+                                __next40pxDefaultSize: true,
+                                __nextHasNoMarginBottom: true,
                                 label: __('Select Preset', 'onceblock'),
                                 value: presetId || 0,
                                 options: presetOptions,
@@ -141,11 +150,14 @@
                         ),
                         wp.element.createElement(PanelBody, { title: __('Options', 'onceblock'), initialOpen: false },
                             wp.element.createElement(ToggleControl, {
+                                __nextHasNoMarginBottom: true,
                                 label: __('Show title', 'onceblock'),
                                 checked: !!showTitle,
                                 onChange: (v) => setAttributes({ showTitle: !!v })
                             }),
                             wp.element.createElement(TextControl, {
+                                __next40pxDefaultSize: true,
+                                __nextHasNoMarginBottom: true,
                                 label: __('Additional CSS class(es)', 'onceblock'),
                                 value: className || '',
                                 onChange: (v) => setAttributes({ className: v })
